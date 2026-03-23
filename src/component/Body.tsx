@@ -1,5 +1,6 @@
 import { configure } from "@testing-library/dom";
 import React from "react";
+import Header from "./Header";
 import {
   BrowserRouter,
   RouterProvider,
